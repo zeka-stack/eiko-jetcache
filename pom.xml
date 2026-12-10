@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xmlns="http://maven.apache.org/POM/4.0.0"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <parent>
+        <groupId>dev.dong4j</groupId>
+        <artifactId>arco-component-parent</artifactId>
+        <version>2027.2.28</version>
+        <relativePath/>
+    </parent>
+    <artifactId>eiko-jetcache</artifactId>
+    <version>${revision}</version>
+    <packaging>pom</packaging>
+    <url>https://github.com/zeka-stack/eiko-jetcache</url>
+    <scm>
+        <url>https://github.com/zeka-stack/eiko-jetcache</url>
+    </scm>
+    <properties>
+        <revision>${global.version}</revision>
+    </properties>
+    <modules>
+        <module>eiko-dict-redis-spring-boot-starter</module>
+    </modules>
+</project>
